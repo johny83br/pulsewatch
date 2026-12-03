@@ -1,13 +1,13 @@
 <?php
 
-namespace Database\\Factories;
+namespace Database\Factories;
 
-use App\\Enums\\MonitorState;
-use App\\Enums\\MonitorStatus;
-use App\\Models\\Monitor;
-use App\\Models\\MonitorGroup;
-use App\\Models\\User;
-use Illuminate\\Database\\Eloquent\\Factories\\Factory;
+use App\Enums\MonitorState;
+use App\Enums\MonitorStatus;
+use App\Models\Monitor;
+use App\Models\MonitorGroup;
+use App\Models\User;
+use Illuminate\Database\Eloquent\Factories\Factory;
 
 /** @extends Factory<Monitor> */
 class MonitorFactory extends Factory
@@ -39,7 +39,7 @@ class MonitorFactory extends Factory
 
     public function forGroup(MonitorGroup $group): static
     {
-        return $this->state(fn () => [
+        return $this->state(fn() => [
             'user_id' => $group->user_id,
             'group_id' => $group->getKey(),
         ]);

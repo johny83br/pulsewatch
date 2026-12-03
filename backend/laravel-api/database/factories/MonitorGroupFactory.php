@@ -1,10 +1,10 @@
 <?php
 
-namespace Database\\Factories;
+namespace Database\Factories;
 
-use App\\Models\\MonitorGroup;
-use App\\Models\\User;
-use Illuminate\\Database\\Eloquent\\Factories\\Factory;
+use App\Models\MonitorGroup;
+use App\Models\User;
+use Illuminate\Database\Eloquent\Factories\Factory;
 
 /** @extends Factory<MonitorGroup> */
 class MonitorGroupFactory extends Factory
