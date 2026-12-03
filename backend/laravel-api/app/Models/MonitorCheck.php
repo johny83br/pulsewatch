@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\MonitorCheckStatus;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -34,6 +36,7 @@ class MonitorCheck extends Model
             'status_code' => 'integer',
             'response_time_ms' => 'integer',
             'checked_at' => 'immutable_datetime',
+            'status' => MonitorCheckStatus::class,
         ];
     }
 

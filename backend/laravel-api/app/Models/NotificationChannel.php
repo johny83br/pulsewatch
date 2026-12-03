@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\NotificationChannelType;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -31,6 +33,7 @@ class NotificationChannel extends Model
         return [
             'configuration' => 'array',
             'enabled' => 'boolean',
+            'type' => NotificationChannelType::class,
         ];
     }
 

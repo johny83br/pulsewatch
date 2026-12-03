@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\OutboxMessageStatus;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 
@@ -33,6 +35,7 @@ class OutboxMessage extends Model
             'attempts' => 'integer',
             'available_at' => 'immutable_datetime',
             'published_at' => 'immutable_datetime',
+            'status' => OutboxMessageStatus::class,
         ];
     }
 }

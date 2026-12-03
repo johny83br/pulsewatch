@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\NotificationStatus;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -35,6 +37,7 @@ class NotificationLog extends Model
             'attempts' => 'integer',
             'sent_at' => 'immutable_datetime',
             'created_at' => 'immutable_datetime',
+            'status' => NotificationStatus::class,
         ];
     }
 

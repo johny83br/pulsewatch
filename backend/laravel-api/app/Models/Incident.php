@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\IncidentSeverity;
+use App\Enums\IncidentStatus;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -39,6 +42,8 @@ class Incident extends Model
             'started_at' => 'immutable_datetime',
             'acknowledged_at' => 'immutable_datetime',
             'resolved_at' => 'immutable_datetime',
+            'status' => IncidentStatus::class,
+            'severity' => IncidentSeverity::class,
         ];
     }
 

@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\MonitorState;
+use App\Enums\MonitorStatus;
+
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -60,6 +63,8 @@ class Monitor extends Model
             'next_check_at' => 'immutable_datetime',
             'last_check_at' => 'immutable_datetime',
             'deleted_at' => 'immutable_datetime',
+            'status' => MonitorStatus::class,
+            'current_state' => MonitorState::class,
         ];
     }
 
